@@ -1,1 +1,1 @@
-This is  a page to link
+[Home](https://github.com/RogerJimbo/RPG-Fighter/wiki)This is  a page to link
